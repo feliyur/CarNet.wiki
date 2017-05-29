@@ -5,7 +5,7 @@
     * windows: Win+r => type 'cmd' => press enter
 * run 
 ```
-conda install -c conda-forge urllib3
+conda install -c conda-forge urllib3[secure]
 ```
 * for other required packages, can search https://anaconda.org/ for package name to find repository (the ``-c`` argument)
 

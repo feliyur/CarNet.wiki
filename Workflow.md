@@ -1,6 +1,6 @@
 # Table of Contents: 
-* [Set up environment](#Set-up-environment)
-* [Getting images from Google Search](#Getting-images-from-Google-Search)
+* [Set up environment](#set-up-environment)
+* [Getting images from Google Search](#getting-images-from-google-search)
 
 # Set up environment
 ## Python environment

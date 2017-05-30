@@ -1,3 +1,7 @@
+# Table of Contents: 
+* [Set up environment](#Set-up-environment)
+* [Getting images from Google Search](#Getting-images-from-Google-Search)
+
 # Set up environment
 ## Python environment
 * install Anaconda https://www.continuum.io/downloads with python 3

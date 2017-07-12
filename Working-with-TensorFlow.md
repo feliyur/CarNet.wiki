@@ -32,3 +32,9 @@ Continue with the official instructions, including sanity check. If a problem ar
 
 
 # Starting out
+* A great explanation of the TensorFlow paradigm, good place to start: https://www.tensorflow.org/get_started/get_started#the_computational_graph
+    * Perhaps would skip the last part tf.contrib.learn just for now
+* Two full learning examples using MNIST standard dataset: https://www.tensorflow.org/get_started/mnist/pros 
+    * one by linear regression, the other by building a small Convolutional Neural Network
+* [A nice post](https://indico.io/blog/tensorflow-data-inputs-part1-placeholders-protobufs-queues/) on ways to train on own, nonstandard database
+

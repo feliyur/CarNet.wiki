@@ -16,6 +16,7 @@ If using Anaconda - make sure to follow TensorFlow installation instructions, as
     * At the time of this writing TensorFlow does not (officially) support the available Python 3.6, did not want to experiment
 * Get PyQt5 (run `pip3 install PyQt5` in the cmd)
 * [Get Spyder](https://pythonhosted.org/spyder/installation.html#installing-on-windows-vista-7-8-10) - using pip ("the hard way") 
+    * Edit: using [jupiter notebook](http://jupyter.org/install.html) might be more stable, flexible and productive, although does not feature built-in step-by-step debugging, although might want to look [into this](https://stackoverflow.com/questions/4929251/can-you-step-through-python-code-to-help-debug-issues)
     * Might want to add desktop shortcut to <Python 3.5 root>\Scripts\spyder3.exe
 
 ### Without GPU support

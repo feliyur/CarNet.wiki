@@ -71,11 +71,11 @@ sudo systemctl isolate graphical.target
 ~~~~
 will turn the graphical interface back on. 
 
-## Run installation 
-﻿sudo sh cuda_8.0.61_375.26_linux.run --override --no-opengl-lib
+## 6. Disable secure boot. See in [1]
 
-## Remarks
-This is not finished. Before installing also need to disable secure boot. See in [1]
+## 7. Run installation 
+﻿`sudo sh cuda_8.0.61_375.26_linux.run --override --no-opengl-lib`
+
 
 ## Additional Links
 [1] [Installing Nvidia CUDA 8.0 on Ubuntu 16.04 for Linux GPU Computing (New Troubleshooting Guide)](https://www.linkedin.com/pulse/installing-nvidia-cuda-80-ubuntu-1604-linux-gpu-new-victor)

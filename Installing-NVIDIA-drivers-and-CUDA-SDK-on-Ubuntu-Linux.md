@@ -71,7 +71,8 @@ sudo systemctl isolate graphical.target
 ~~~~
 will turn the graphical interface back on. 
 
-## 6. Disable secure boot. See in [1]
+## 6. Disable secure boot. 
+See in [1]
 
 ## 7. Run installation 
 ﻿`sudo sh cuda_8.0.61_375.26_linux.run --override --no-opengl-lib`
